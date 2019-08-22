@@ -4,11 +4,13 @@
 
 # Step 2:
 
+```
 git clone https://github.com/KidomMoc/YahahaEngine.git
+```
 
 # Step 3:
 
-按照 [1][Development 页面]的说明向框架内添加足够的内容。
+按照 [Development 页面][1]的说明向框架内添加足够的内容。
 
 [1]: https://github.com/KidomMoc/YahahaEngine/wiki/Development
 
