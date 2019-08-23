@@ -193,7 +193,7 @@ _componentManagers[(u8) ComponentType::TYPE] =
 系统的初始化方式如下：
 
 ```
-DerivedSystem *sys = new
+System *sys = new
     (MemoryManager::instance ()->allocScene (sizeof (DerivedSystem)))
     DerivedSystem ();
 _systems.append (sys);
