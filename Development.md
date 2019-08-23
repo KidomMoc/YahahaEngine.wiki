@@ -204,7 +204,7 @@ _systems.append (sys);
 组件的初始化方式如下：
 
 ```
-case (ComponentType::TYPE):
+case (u8) ComponentType::TYPE:
     get needed attrs from e
     DerivedComponent c (entity.entity, ...);
     entity.addComponent<DerivedComponent> (c);
